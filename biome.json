@@ -12,14 +12,18 @@
     "enabled": true,
     "indentStyle": "space",
     "indentWidth": 2,
-    "includes": ["src"]
+    "includes": [
+      "src"
+    ]
   },
   "linter": {
     "enabled": true,
     "rules": {
       "preset": "recommended"
     },
-    "includes": ["src"]
+    "includes": [
+      "src"
+    ]
   },
   "javascript": {
     "formatter": {

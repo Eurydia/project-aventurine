@@ -1,3 +1,4 @@
+import GitHubIcon from "@mui/icons-material/GitHub";
 import CodeRounded from "@mui/icons-material/CodeRounded";
 import DownloadRounded from "@mui/icons-material/DownloadRounded";
 import SendRounded from "@mui/icons-material/SendRounded";
@@ -109,6 +110,16 @@ export const LiveEditor: FC = () => {
       <Layout
         slotAppBar={
           <ButtonGroup disableElevation variant="outlined">
+            <a
+              href="https://github.com/Eurydia/project-aventurine"
+              target="_blank"
+            >
+              <AdaptiveButton
+                collapsed={matchBreakpointXs}
+                startIcon={<GitHubIcon />}
+                children="Github"
+              />
+            </a>
             <AdaptiveButton
               collapsed={matchBreakpointXs}
               startIcon={<CodeRounded />}
